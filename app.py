@@ -6,7 +6,7 @@ try:
     potencia = float(input("Potência do aparelho (W): "))
     uso = float(input("Uso diário (horas estimadas): "))
     if potencia <= 0: print("Erro: A potência deve ser maior que zero.")
-    if uso <= 0: print("Erro: A potência deve ser maior que zero.")
+    if uso <= 0: print("Erro: As horas de uso devem ser maior que zero.")
     else:
         # Processamento
         consumo_mensal = potencia * uso * 30
